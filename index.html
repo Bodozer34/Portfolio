@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css"/>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg custom-nav navbar-dark fixed-top">
+        <div class="container-fluid container-custom">
+          <a class="navbar-brand d-flex gap-1 p-2" href="#">
+            <h3 class="text-white fs-4">BODOZER</h3>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse custom-collapse pe-4 me-5"
+            id="navbarSupportedContent"
+          >
+            <ul class="navbar-nav me-auto mt-1 mb-2 mb-lg-0 m-xl-auto d-flex gap-3">
+              <li class="nav-item">
+                <a class="nav-link d-inline active" aria-current="page" href="#">Home</a>
+              </li>
+                <li class="nav-item">
+                <a class="nav-link d-inline active" aria-current="page" href="#"
+                  >About</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link d-inline active" href="#skill">Skill</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link d-inline active" aria-current="page" href="#projects"
+                  >Projects</a
+                >
+              </li>
+            
+            </ul>
+            <div class="img-container">
+              <img src="images/Screenshot_20250729_212010_Photo Editor.jpg" alt="" class="profile">
+            </div>
+
+            <!-- <button class="btn btn-custom text-white">Order Now</button> -->
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="hero-section container-fluid d-flex justify-content-center align-items-center fa-scroll" >
+
+      <div class="row justify-content-center">
+        <div class="col-md-10 col-lg-6 z-1 text-center pt-4 ">
+        
+          <div class="content">
+             <h1 class=" display-6 fw-bold title autoShow "  style="color: #d28abbe2; ">Hi, I am
+           </h1>  
+             
+          <h2 class="fs-1 fw-bold autoShow" style="color: #e175afb8;"> Chit KO KO Aung</h2>
+          <p class="my-3 p-lg-3 autoShow fs-5" style="color: rgba(123, 104, 112, 0.611);">
+            I'm a frontend developer passionate about creating clean, modern, and responsive websites using HTML, CSS, JavaScript, and Bootstrap. I'm currently studying Software Engineering at the University of Information Technology and constantly building projects to level up my skills.
+          </p>
+          <!-- <div class="div d-flex justify-content-center gap-2">
+            <button class="btn btn-custom text-white py-2 px-3 autoShow">
+              <i class="fa-solid fa-mug-saucer"></i>
+              Order Now
+            </button>
+            <button class="btn btn-outline-light py-2 px-3 autoShow">View Menu</button>
+          </div> -->
+                 <div class="img-fluid icon-custom d-flex justify-content-center pt-0">
+                  <a href=""><i class="icon fa-brands fa-instagram px-3 fs-5"></i></a>
+                  <a href=""><i class="icon fa-brands fa-facebook px-3 fs-5"></i></a>
+                  <a href=""><i class="icon fa-brands fa-twitter px-3 fs-5"></i></a>
+                </div>  
+        </div>
+
+        </div>
+        <div class="col-md-10 col-lg-6 ">
+         <div class="img-container">
+           <img src="images/close-up-laptop-keyboard-colorful-neon-illumination-backlit-keyboard.jpg" alt="" class="autoShow">
+         </div>
+        </div>
+      </div>
+     
+    </div>
+
+
+
+      <div  class="container skill"  id="skill">
+        <h1 class="title autoShow" style="color: #ca8fc9;">SKILL</h1>
+        <div class="listSkill autoShow">
+            <div class="item autoShow">
+                <div class="name text-center text-black-50">HTML</div>
+                <div class="evaluate" style="--point:80%"></div>
+            </div>
+            <div class="item autoShow">
+                <div class="name text-center text-black-50">CSS</div>
+                <div class="evaluate" style="--point:80%"></div>
+            </div>
+            <div class="item autoShow">
+                <div class="name text-center text-black-50">Bootstrap</div>
+                <div class="evaluate" style="--point:60%"></div>
+            </div>
+            <div class="item autoShow">
+                <div class="name text-center text-black-50">Javascript</div>
+                <div class="evaluate" style="--point:50%"></div>
+            </div>
+          
+        </div>
+       </div>
+  
+
+    <div class="carousel ">
+          <div class="list" id="projects">
+            
+              <div class="item " >
+                
+                  <img src="images/ofrkupd8a9wh1wenvr8c.jpg">
+                  <div class="introduce">
+                      <div class="title" >DESIGN SLIDER</div>
+                      <div class="topic"> Projects</div>
+                      <div class="des">
+                          <!-- 20 lorem -->
+                        This challenge is perfect if you're just getting started. The shift between the layouts will be a nice test if you're new to building responsive projects.                    </div>
+
+                      <a href="https://3column-card-preview.vercel.app" target="_blank">                   
+                        <button class="seeMore">3-column preview card component &#8599 </button></a>
+                  </div>
+                
+              </div>
+
+              <div class="item">
+                  <img src="images/image.png">
+                
+                <div class="introduce">
+                      <div class="title">DESIGN SLIDER</div>
+                      <div class="topic"> Projects</div>
+                      <div class="des">
+                          <!-- 20 lorem -->
+                        My first HTML & CSS-only project to build product preview card component.
+                      </div>
+                      <a href="https://product-preview-jet-nu.vercel.app" target="_blank">
+                        <button class="seeMore"> Product preview card component &#8599</button>
+                      </a>
+                  </div>
+                
+              </div>
+
+              <div class="item">
+                  <img src="images/t1shleo9aako7yuryeu1.jpg">
+                  <div class="introduce">
+                      <div class="title">DESIGN SLIDER</div>
+                      <div class="topic"> Projects</div>
+                      <div class="des">
+                          <!-- 20 lorem -->
+
+                        Put your layout skills to the test with this HTML & CSS landing page challenge. This challenge includes a design for hover states.
+                        </div>
+                      
+                      <a href="https://3column-card-preview-e3g4.vercel.app" target="_blank">
+                        <button class="seeMore">Clipboard landing page &#8599</button></a>
+                      
+                  </div>
+                
+              </div>
+
+              <div class="item">
+                  <img src="images/uexlm4gqpyytruswkf8a.jpg">
+                  <div class="introduce">
+                      <div class="title">DESIGN SLIDER</div>
+                      <div class="topic"> Projects</div>
+                      <div class="des">
+                          <!-- 20 lorem -->
+
+                          In this small project, you'll build out your social link-sharing profile. You can even personalize it and use it to share all your social profiles!
+                      </div>
+                      <a href="https://social-link-profile-navy.vercel.app" target="_blank">
+                        <button class="seeMore">Social links profile &#8599</button>
+
+                      </a>
+                      
+                  </div>
+                
+              </div>
+
+              <div class="item">
+                  <img src="images/yjly0l5ohx3f2kz6bbvg.jpg">
+                  <div class="introduce">
+                    <div class="title">DESIGN SLIDER</div>
+                      <div class="topic"> Projects</div>
+
+                      <div class="des">
+                          <!-- 20 lorem -->
+                          A perfect challenge for beginners, this project will get you working with a two column layout.                
+                      </div>
+                      <a href="https://huddle-landing-page-six-chi.vercel.app" target="_blank">
+                          <button class="seeMore">Huddle landing page with a single introductory section &#8599</button>
+                      </a>
+                  </div>
+              </div>
+
+              <div class="item">
+                  <img src="images//Screenshot (994).png">
+                  <div class="introduce">
+                      <div class="title">DESIGN SLIDER</div>
+                      <div class="topic">Projects</div>
+                      <div class="des">
+                          <!-- 20 lorem -->
+                          A responsive café website designed with clean layout principles and optimized for both desktop and mobile viewing.
+                      </div>
+                      <a href="https://cafe-ruby-five.vercel.app" target="_blank">
+                        <button class="seeMore">Cafe Shop landing page with multiple sections &#8599</button>
+                      </a>
+                    
+                  </div>
+                
+              </div>
+               <div class="item">
+                  <img src="images//Screenshot (1001).png">
+                  <div class="introduce">
+                      <div class="title">DESIGN SLIDER</div>
+                      <div class="topic">Projects</div>
+                      <div class="des">
+                          <!-- 20 lorem -->
+                          A great challenge for practicing clean card layouts and improving your responsive design skills.
+                      </div>
+                      <a href="https://four-card-preview-plum.vercel.app" target="_blank">
+                        <button class="seeMore">Four-card-preview &#8599</button>
+                      </a>
+                    
+                  </div>
+                
+              </div>
+          </div>
+          <div class="arrows" >
+              <button id="prev"><</button>
+              <button id="next">></button>
+              
+          </div>
+    
+
+    </div>
+
+    
+    <footer class="footer-custom container">
+      
+
+      <p class="text-center py-3 hr-custom">
+        @2025 BODOZER. All rights reserved. | Privacy Policy | Terms of
+        Service
+      </p>
+    </footer>
+    
+    
+    <script src="app.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+   
+  </body>
+</html>
